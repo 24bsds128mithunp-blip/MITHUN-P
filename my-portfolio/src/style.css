@@ -1,0 +1,110 @@
+:root{
+  --bg: #0f172a;
+  --bg-alt: #111827;
+  --card: #1e293b;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-2: #a78bfa;
+  --border: #1f2937;
+  --ring: rgba(56,189,248,.25);
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; scroll-behavior: smooth; }
+
+body{
+  margin: 0;
+  font-family: Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.container{ width: min(1100px, 92%); margin: 0 auto; }
+.center{ text-align: center; }
+.section{ padding: 70px 0; }
+.section.alt{ background: var(--bg-alt); }
+
+h1, h2, h3{ margin: 0 0 12px 0; line-height: 1.2; }
+
+.site-title{
+  font-size: clamp(32px, 6vw, 56px);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.site-header{
+  padding: 90px 0 70px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.hello{ font-weight: bold; }
+.intro{ color: var(--muted); }
+
+.btn{
+  display: inline-block;
+  padding: 12px 18px;
+  margin-top: 16px;
+  border-radius: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+}
+.btn.primary{
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #0b1220;
+}
+
+.profile{
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 18px auto 14px;
+  border: 3px solid var(--accent);
+}
+
+.about-text{ max-width: 640px; margin: 0 auto; color: var(--muted); }
+
+.projects-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.card{
+  background: var(--card);
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+}
+
+.contact-form{
+  display: grid;
+  gap: 10px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+input{
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #0b1220;
+  color: var(--text);
+}
+button{ cursor: pointer; }
+
+.site-footer{
+  padding: 36px 0 56px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 900px){ .projects-grid{ grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px){ .projects-grid{ grid-template-columns: 1fr; } }

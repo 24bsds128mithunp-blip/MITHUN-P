@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<header class="site-header">
+  <div class="container">
+    <h1 class="site-title">My Portfolio</h1>
+    <p class="hello">Hello! 👋</p>
+    <p class="intro">I’m Mithun — welcome to my personal portfolio.</p>
+    <a href="#projects" class="btn primary">View My Work</a>
+  </div>
+</header>
+
+<main>
+  <!-- About Me -->
+  <section id="about" class="section">
+    <div class="container center">
+      <h2>About Me</h2>
+      <img
+        class="profile"
+        src="https://i.ibb.co/N2HRM2dQ/photo.jpg"
+        alt="Mithun profile photo"
+      />
+      <p class="about-text">
+        I am a Data Science student.<br>
+        Passionate about data-driven solutions and analytics.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section alt">
+    <div class="container">
+      <h2 class="center">Projects</h2>
+
+      <div class="projects-grid">
+        <article class="card">
+          <h3>Food Ordering App</h3>
+          <p>A mobile-friendly app for ordering food online.</p>
+        </article>
+
+        <article class="card">
+          <h3>My Portfolio</h3>
+          <p>A responsive portfolio to showcase my work & skills.</p>
+        </article>
+
+        <article class="card">
+          <h3>Gate Sensor</h3>
+          <p>IoT sensor system for smart gate automation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="center">Contact Me</h2>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" value="Mithun.P" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" value="24bsds128mithunp@skacas.ac.in" required />
+
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" value="6380860352" required />
+
+        <button type="submit" class="btn primary">Send</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> Mithun • All rights reserved.</p>
+  </div>
+</footer>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
